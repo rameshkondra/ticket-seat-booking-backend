@@ -10,7 +10,7 @@ app.use(express.json());
 const PORT = process.env.PORT || 5000;
 
 const rows = ['A','B','C','D','E'];
-const columns = 8;
+const columns = 6;
 
 let seats = [];
 
